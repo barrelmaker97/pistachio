@@ -39,7 +39,7 @@ unwrap_used = "warn"
 
 [dependencies]
 clap = { version = "4.5.17", features = ["derive", "env"] }
-env_logger = "0.11.10"
+env_logger = { version = "0.11.10", default-features = false, features = ["auto-color", "humantime"] }
 log = "0.4.32"
 metrics = "0.25.1"
 metrics-exporter-prometheus = { version = "0.19.0", default-features = false, features = ["http-listener"] }
